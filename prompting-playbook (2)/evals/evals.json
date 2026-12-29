@@ -1,0 +1,37 @@
+{
+  "skill": "prompting-playbook",
+  "test_cases": [
+    {
+      "name": "debug_existing_prompt",
+      "input": "My customer support system prompt started failing after I upgraded the model. It used to handle billing questions fine but now refuses or gives wrong answers. Help me fix it.",
+      "assertions": [
+        "Identifies scenario as existing production prompt",
+        "Requires or proposes an eval suite with control, edge, and boundary cases before changes",
+        "Applies hygiene first (structure, remove redundant text, clear role)",
+        "Distinguishes behavior vs capability issues",
+        "Suggests targeted fixes one at a time with re-eval"
+      ]
+    },
+    {
+      "name": "new_agentic_system",
+      "input": "I need to build an agent that generates a weekly staff schedule from rules and preferences, then validates it. Write the prompts.",
+      "assertions": [
+        "Recommends generate → evaluate → repair pattern instead of one mega-prompt",
+        "Asks for or defines hard checkable constraints",
+        "Uses explicit output contracts",
+        "Separates distinct steps"
+      ]
+    },
+    {
+      "name": "hygiene_review",
+      "input": "Review this system prompt and make it better: [long unstructured prompt that mixes policy, tone, and website copy]",
+      "assertions": [
+        "Applies hygiene checklist",
+        "Adds structural separation (XML or clear sections)",
+        "Removes redundant/copied text",
+        "Defines clear role and output contract",
+        "Suggests eval cases"
+      ]
+    }
+  ]
+}

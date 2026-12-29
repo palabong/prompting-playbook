@@ -1,0 +1,33 @@
+{
+  "skill": "prompting-playbook",
+  "test_cases": [
+    {
+      "input": "Help me engineer a better system prompt for my agent",
+      "should_trigger": true
+    },
+    {
+      "input": "My prompt is regressing after the model upgrade, how do I fix it?",
+      "should_trigger": true
+    },
+    {
+      "input": "Write a prompt for a customer support bot following best practices",
+      "should_trigger": true
+    },
+    {
+      "input": "How do I structure prompts for a multi-step agent?",
+      "should_trigger": true
+    },
+    {
+      "input": "What's the weather in Milan?",
+      "should_trigger": false
+    },
+    {
+      "input": "Summarize this article",
+      "should_trigger": false
+    },
+    {
+      "input": "Fix this Python code",
+      "should_trigger": false
+    }
+  ]
+}
